@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "540181405222",
+    "firebase_url": "https://tyco-king-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tyco-king",
+    "storage_bucket": "tyco-king.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540181405222:android:3f6050696f604f9d9f50e7",
+        "android_client_info": {
+          "package_name": "com.tycoGames.tycoKing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_GOOGLE_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
