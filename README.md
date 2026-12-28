@@ -1,6 +1,6 @@
-#  Dragon vs Tiger Multiplayer
+# Tiger vs Dragon — Multiplayer
 
-▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Tyco-King/)**
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Tiger-vs-Dragon/)**
 
 A Dragon vs Tiger concept multiplayer card-betting game built in Unity. Players log in, join a lobby, and place chip bets on Dragon, Tiger or Equal before the cards are shuffled and the winner is declared, with balances kept in sync across clients.
 
