@@ -1,4 +1,4 @@
-# Tyco King — Dragon vs Tiger Multiplayer
+#  Dragon vs Tiger Multiplayer
 
 ▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Tyco-King/)**
 
